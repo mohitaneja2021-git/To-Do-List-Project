@@ -1,0 +1,99 @@
+body { 
+  background: linear-gradient(#0b4885, #c83f3f); 
+  margin: 0; 
+  font-family: Arial, sans-serif; 
+  min-height: 100vh; /* Ensures the gradient stretches to the bottom of the screen */
+}
+
+
+.todo-container {
+  width: 100%;
+  padding-top: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #111;
+}
+
+/* Form */
+form {
+  width: 90%;
+  max-width: 1170px;
+  margin: 30px auto;
+  display: flex;
+  height: 50px;
+  gap: 10px;
+}
+
+form input {
+  flex: 1;
+  font-size: 25px;
+  padding: 0 10px;
+}
+
+.save-btn {
+  width: 180px;
+  font-size: 25px;
+  color: white;
+  background-color: rgb(28, 66, 3);
+  border: none;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: blue;
+}
+
+/* Todo List */
+ul {
+  width: 90%;
+  max-width: 1170px;
+  margin: 20px auto;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each task */
+li {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 50px;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: white;
+  font-size: 25px;
+  border-radius: 5px;
+}
+
+/* Task text */
+li span {
+  flex: 1;
+}
+
+/* Delete button */
+.delete-btn {
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  font-size: 25px;
+  color: red;
+  background-color: rgb(28, 66, 3);
+
+  border: none;
+  border-radius: 4px;
+
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: red;
+  color: white;
+}
